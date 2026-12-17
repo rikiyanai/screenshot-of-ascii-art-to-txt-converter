@@ -1,22 +1,7 @@
 # Screenshot of ASCII Art to TXT Converter
+Self explanatory 
 
-## License
-
-Original project code is available under the [MIT License](LICENSE).
-
-Bundled fonts, sample artwork and other third party material retain their respective terms. See [dependencies and attribution](docs/DEPENDENCIES.md) and [source provenance](docs/provenance.md).
-
-Experimental screenshot to text conversion for character art.
-
-There are two decoders: one for a regular character grid and one for
-proportional Saitamaar art. Choose the decoder yourself. Neither has been
-validated across a broad range of real screenshots.
-
-The grid decoder recovered 54 of 67 characters on one real screenshot. The
-proportional decoder recovered 22 of 24 rows on one real screenshot after
-normalizing spaces within blank runs. Details and sample commands are below.
-
-## Corpus evaluation
+## How well does it work? Corpus evaluation:
 
 On 12,816 ascii-art.de pairs with independently varied image margins of
 0 to 31 pixels, the grid decoder recovered 112,909 of 217,049 rows exactly
@@ -211,3 +196,21 @@ regenerating.
 
 See [docs/provenance.md](docs/provenance.md) for source information and
 [docs/DEPENDENCIES.md](docs/DEPENDENCIES.md) for runtime dependencies and licenses.
+
+
+
+## License
+
+Original project code is available under the [MIT License](LICENSE).
+
+Bundled fonts, sample artwork and other third party material retain their respective terms. See [dependencies and attribution](docs/DEPENDENCIES.md) and [source provenance](docs/provenance.md).
+
+Experimental screenshot to text conversion for character art.
+
+There are two decoders: one for a regular character grid and one for
+proportional Saitamaar art. Choose the decoder yourself. Neither has been
+validated across a broad range of real screenshots.
+
+The grid decoder recovered 54 of 67 characters on one real screenshot. The
+proportional decoder recovered 22 of 24 rows on one real screenshot after
+normalizing spaces within blank runs. Details and sample commands are below.
